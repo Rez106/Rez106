@@ -4,10 +4,7 @@
     <a href="https://www.linkedin.com/in/rez106">
     <img src="https://img.shields.io/badge/LinkedIn-blue?&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-    <a href="#">
-    <img src="https://img.shields.io/badge/Instagram-purple?&logo=instagram&logoColor=white" alt="Instagram Badge"/>
-  </a>
-    <a href="https://t.me/Rez106">
+  <a href="https://t.me/Rez106">
     <img src="https://img.shields.io/badge/Telegram-blue?&logo=telegram&logoColor=white" alt="Telegram Badge"/>
   </a>
   </div>
