@@ -32,6 +32,8 @@
 <div id="about-me">
   <h2>👨🏼‍💻 About Me:</h2>
 <ul>
+  <li>🌐 <a href="https://rezadarvishi.me">Portfolio</a>
+</li>
   <li>💻 I.T Associate Degree
 </li>
   <li>💟 Love Coding...
