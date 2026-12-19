@@ -59,15 +59,15 @@
 <div id="about-me">
   <h2>👨🏼‍💻 About Me:</h2>
 <ul>
-  <li>🌐 <a href="https://rezadarvishi.me">Portfolio</a>
+  <li>🌐 <a href="https://rezadarvishi.com">Portfolio</a>
 </li>
   <li>💻 I.T Associate Degree
 </li>
   <li>💟 Love Coding...
 </li>
-  <li>🎶 Addicted To Music
+  <li>🎶 Music Enjoyer
 </li>
-  <li>📧 darvishireza8181@gmail.com
+  <li>📧 <a href="mailto:rezadarvishi8181@gmail.com">rezadarvishi8181@gmail.com</a>
 </li>
   <li>
     🤝 Love Working In Teams
